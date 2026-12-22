@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Entorno virtual
+venv_wsl/
+
+# Datos locales (raw y resultados)
+data/raw/
+data/output/
+
+# Checkpoints de Jupyter y caché de Python
+.ipynb_checkpoints/
+__pycache__/
